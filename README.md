@@ -1,98 +1,88 @@
 <p align="center">
-  <img src="profile-banner.png" width="100%" alt="Carlos Shrestha - Network Security and Cybersecurity">
+  <img src="profile-banner.png" width="100%" alt="Carlos Shrestha — Network Security">
 </p>
 
 <h1 align="center">Carlos Shrestha</h1>
+
 <p align="center">
-  Network Security Student | Cybersecurity | Cloud Infrastructure
+  <strong>Final-year Network Security student</strong> · Linnaeus University, Växjö, Sweden<br/>
+  Network security · Infrastructure · Cloud
 </p>
 
-
-# Carlos Shrestha
-### Network Security Student | Cybersecurity | Cloud & Infrastructure Security
-
-📍 Växjö, Sweden  
-🎓 Network Security Student at Linnaeus University  
-🔍 Interested in Cybersecurity, Network Security, Digital Forensics and Cloud Infrastructure
+<p align="center">
+  <a href="https://www.linkedin.com/in/carlos-shrestha-6ba5a9324/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:YOUR@EMAIL.COM"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
-## About Me
+## About
 
-I am a final-year Network Security bachelor's student at **Linnaeus University, Sweden**, with an interest in understanding, building and securing modern IT infrastructure.
+I am a final-year Network Security student at Linnaeus University, Sweden. I like understanding how networks are put together — and then finding where they are put together badly.
 
-Throughout my studies, I have worked on academic projects and practical laboratories involving network infrastructure, security configurations, Linux systems, cloud technologies and cybersecurity research.
+My coursework and labs cover network infrastructure, segmentation and access control, firewalls, Linux administration, cloud infrastructure and digital forensics. I learn by building and documenting: the projects here include the configurations, the tests I ran, and what the results showed.
 
-I enjoy learning by building, experimenting, troubleshooting and documenting technical solutions. I am currently focused on strengthening my practical skills and developing a portfolio that demonstrates my academic and technical work.
+I am looking for junior roles or internships in network security, SOC operations or infrastructure security.
 
-My goal is to continue developing towards a career in **Network Security and Cybersecurity**, while exploring opportunities in infrastructure security, cloud security and digital forensics.
+## Focus areas
 
-## Areas of Interest
+- Network security and segmentation — VLANs, ACLs, firewall policy
+- Routing and switching — Cisco IOS
+- Firewalls and VPNs — pfSense
+- Linux and server administration
+- Cloud infrastructure and IaC — AWS, Terraform
+- Digital forensics and incident investigation
 
-- 🔐 Network Security & Infrastructure Protection
-- 🌐 Network Architecture, Routing & Switching
-- 🛡️ Firewalls, VPNs & Network Segmentation
-- ☁️ Cloud Infrastructure & Security
-- 🐧 Linux & Server Administration
-- 🔎 Digital Forensics & Incident Investigation
-- 🔬 Vulnerability Research & Security Analysis
+## Featured projects
 
+### [Enterprise Network Security Lab](https://github.com/Carlos-Shrestha/enterprise-network-security-lab)
 
-## 🛠️ Technologies & Tools
+Segmented enterprise network built on Cisco Catalyst switches and pfSense: four VLANs, 802.1Q trunking, inter-VLAN routing on a Layer 3 core, plus ACLs and firewall policy separating trusted, guest, DMZ and management segments. Includes sanitized device configurations and the results of connectivity and isolation tests.
 
-### Networking & Security
+`Cisco IOS` · `pfSense` · `802.1Q` · `ACL` · `DHCP` · `Inter-VLAN routing`
+
+### [Migraine Prediction System](https://github.com/Carlos-Shrestha/migraine_prediction_system)
+
+Course project on machine learning for migraine prediction. [One line: what you built, what data, what stack.]
+
+`Java` · `Spring` · `[ML stack]`
+
+## Toolbox
+
+**Networking & security**
+
 ![Cisco](https://img.shields.io/badge/Cisco-Networking-049fd9)
 ![pfSense](https://img.shields.io/badge/pfSense-Firewall-212121)
 ![Wireshark](https://img.shields.io/badge/Wireshark-Analysis-1679A7)
 ![OpenSSL](https://img.shields.io/badge/OpenSSL-Cryptography-721412)
 ![Nmap](https://img.shields.io/badge/Nmap-Network_Scanning-4682B4)
 
-### Systems & Infrastructure
+**Systems & infrastructure**
+
 ![Linux](https://img.shields.io/badge/Linux-Systems-FCC624?logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-Server-E95420?logo=ubuntu&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-Web_Server-D22128?logo=apache&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows-Server-0078D6?logo=windows&logoColor=white)
 
-### Cloud & Development
+**Cloud & development**
+
 ![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?logo=amazonaws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Programming-3776AB?logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white)
 
-## Selected Academic & Practical Work
+## Currently
 
-My GitHub repositories document practical exercises, academic projects, experiments and technical investigations completed during my studies.
-
-Projects I am currently preparing to document include:
-
-- **Enterprise Network Security Lab** – Network design, VLAN implementation, routing, switching, access control and firewall integration.
-- **AWS Infrastructure with Terraform** – Cloud infrastructure provisioning and management using Infrastructure as Code.
-- **PKI & TLS Security Lab** – Certificate generation, HTTPS configuration and network traffic analysis.
-- **Digital Forensics** – Learning and exploring digital investigation methodologies and evidence handling.
-- **Wireless & Bluetooth Security Research** – Technical research into Bluetooth vulnerabilities and security implications.
-- **Mobile Device Management Experiment** – Exploring device management and security policies across Android and Windows.
-
-## Currently Working On
-
-- Building a practical cybersecurity portfolio.
-- Exploring network and infrastructure security.
-- Developing cloud infrastructure skills with AWS and Terraform.
-- Participating in a collaborative machine learning and detection challenge (DDH26).
-- Preparing for my bachelor's degree project.
+- Final-year bachelor's project — [topic]
+- Documenting lab work from my courses as public, reproducible repos
+- Building cloud infrastructure skills with AWS and Terraform
+- Open to junior network security / SOC / infrastructure security roles
 
 ## Education
 
-**Bachelor's Programme in Network Security**  
-Linnaeus University, Växjö, Sweden  
-Final year | Expected graduation: To be confirmed
+**BSc Network Security** — Linnaeus University, Växjö
+Final year · Expected graduation [Month Year]
 
-## Let's Connect
+## Connect
 
-I am interested in connecting with students, cybersecurity professionals, researchers and organizations working in network security and related fields.
-
-- GitHub: [Carlos-Shrestha](https://github.com/Carlos-Shrestha)
-- Location: Växjö, Sweden
-
----
-
-*This profile documents my learning journey, academic projects and practical exploration of network security and cybersecurity. Projects are presented according to their actual implementation and completion status.*
+[LinkedIn](https://www.linkedin.com/in/carlos-shrestha-6ba5a9324/) · [Email](mailto:YOUR@EMAIL.COM) · Växjö, Sweden
