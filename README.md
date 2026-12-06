@@ -27,31 +27,27 @@ My goal is to continue developing towards a career in **Network Security and Cyb
 - 🔎 Digital Forensics & Incident Investigation
 - 🔬 Vulnerability Research & Security Analysis
 
-## Technical Skills & Tools
 
-**Networking & Security**
-- Cisco IOS, VLANs, Inter-VLAN Routing, ACLs
-- pfSense Firewall
-- Network Segmentation and Security Policies
+## 🛠️ Technologies & Tools
 
-**Systems & Infrastructure**
-- Linux / Ubuntu
-- Windows Server
-- Apache Web Server
+### Networking & Security
+![Cisco](https://img.shields.io/badge/Cisco-Networking-049fd9)
+![pfSense](https://img.shields.io/badge/pfSense-Firewall-212121)
+![Wireshark](https://img.shields.io/badge/Wireshark-Analysis-1679A7)
+![OpenSSL](https://img.shields.io/badge/OpenSSL-Cryptography-721412)
+![Nmap](https://img.shields.io/badge/Nmap-Network_Scanning-4682B4)
 
-**Security & Analysis Tools**
-- Wireshark / TShark
-- OpenSSL
-- Nmap
+### Systems & Infrastructure
+![Linux](https://img.shields.io/badge/Linux-Systems-FCC624?logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-Server-E95420?logo=ubuntu&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-Web_Server-D22128?logo=apache&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows-Server-0078D6?logo=windows&logoColor=white)
 
-**Cloud & Infrastructure as Code**
-- Amazon Web Services (AWS)
-- Terraform
-
-**Programming & Development**
-- Python
-- Git & GitHub
-- Bash (learning and practical use)
+### Cloud & Development
+![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Programming-3776AB?logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white)
 
 ## Selected Academic & Practical Work
 
