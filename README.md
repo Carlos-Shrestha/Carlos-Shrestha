@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="Carlos Shrestha - Network Security and Cybersecurity">
+</p>
+
+<h1 align="center">Carlos Shrestha</h1>
+<p align="center">
+  Network Security Student | Cybersecurity | Cloud Infrastructure
+</p>
+
+
 # Carlos Shrestha
 ### Network Security Student | Cybersecurity | Cloud & Infrastructure Security
 
